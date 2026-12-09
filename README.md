@@ -14,7 +14,7 @@
 
 ## 👋 About
 
-- 🎓 Software Engineering @ **FPT University Can Tho** (graduating 10/2026)
+- 🎓 Software Engineering @ **FPT University Can Tho** (2026)
 - 💼 4-month **full-stack internship at FPT Software** (Java Spring Boot, React)
 - 🚀 **Deputy Leader** of capstone project **MeGo** (Node.js, Express, MongoDB), live on Render + Vercel
 - 🔐 Comfortable with REST API design, JWT authentication, role-based authorization, and API docs with Swagger
