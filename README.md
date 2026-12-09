@@ -45,7 +45,7 @@
 
 `Node.js` `Express` `MongoDB` `Mongoose` `React` `Vite` `JWT` `GitLab`
 
-🔗 **[Live Demo](https://YOUR-MEGO-DEMO-LINK)** · [Backend](https://YOUR-MEGO-BACKEND-LINK) · [Frontend](https://YOUR-MEGO-FRONTEND-LINK)
+🔗 **[Live Demo](https://megofe.vercel.app/)** · [Backend](https://gitlab.com/mego-team/megobe) · [Frontend](https://gitlab.com/mego-team/megofe)
 
 ### 🎬 Movie Ticket Booking Platform
 *FPT Software Can Tho · 05/2025 – 08/2025 · OJT Intern (Full-stack) · Team of 6*
@@ -56,7 +56,7 @@
 
 `Java` `Spring Boot` `Spring Security` `PostgreSQL` `JPA/Hibernate` `React` `Swagger`
 
-🔗 **[Live Demo](https://YOUR-MOVIE-DEMO-LINK)** · [Backend](https://YOUR-MOVIE-BACKEND-LINK) · [Frontend](https://YOUR-MOVIE-FRONTEND-LINK)
+🔗 **[Live Demo](https://movie-theater-frontend-sigma.vercel.app/)** · [Backend](https://gitlab.com/tainguyen4567/movie-theater-backend) · [Frontend](https://gitlab.com/tainguyen4567/movie-theater-frontend)
 
 ---
 
@@ -84,9 +84,9 @@
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tantainguyen5342@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://YOUR-LINKEDIN-LINK)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2EA043?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-PORTFOLIO-LINK)
-[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://YOUR-GITLAB-LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nguy%E1%BB%85n-t%E1%BA%A5n-t%C3%A0i-3654aa324/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2EA043?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-tainguyen.pages.dev/)
+[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/tainguyen4567)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4CC6A,100:2ea043&height=90&section=footer" width="100%" />
 
