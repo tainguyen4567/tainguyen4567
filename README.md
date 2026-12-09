@@ -14,7 +14,7 @@
 
 ## 👋 About
 
-- 🎓 Software Engineering @ **FPT University Can Tho** (2026)
+- 🎓 Software Engineering @ **FPT University Can Tho** (graduating 10/2026)
 - 💼 4-month **full-stack internship at FPT Software** (Java Spring Boot, React)
 - 🚀 **Deputy Leader** of capstone project **MeGo** (Node.js, Express, MongoDB), live on Render + Vercel
 - 🔐 Comfortable with REST API design, JWT authentication, role-based authorization, and API docs with Swagger
@@ -76,17 +76,6 @@
 - **B.Sc. Software Engineering**, FPT University Can Tho (10/2022 – 10/2026), GPA 3.0/4.0
 - Software Development Lifecycle · User Experience Research and Design · Project Management Principles and Practices *(Coursera)*
 - AI Practical Training *(FPT University)*
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=tainguyen4567&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="160" src="https://streak-stats.demolab.com?user=tainguyen4567&theme=tokyonight&hide_border=true" />
-
-</div>
 
 ---
 
