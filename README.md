@@ -60,6 +60,17 @@
 
 ---
 
+## 🧪 Side Projects
+
+| Project | Description | Links |
+|---|---|---|
+| **meBike** | Bike-related web app (React frontend + Node.js backend). | [Demo](https://mebikefe.vercel.app/) · [Backend](https://gitlab.com/tainguyen4567/mebike) · [Frontend](https://gitlab.com/tainguyen4567/mebikefe) |
+| **SmartFinanceAI** | Smart personal finance manager. Built with AI assistance; I handled the design, integration and deployment. | [Demo](https://smart-finance-ai-nu.vercel.app/) · [Source](https://github.com/tainguyen4567/SmartFinanceAI) |
+| **CO-Fitness** | Fitness web app (frontend + backend). | [Demo](https://co-fitness-fe-sztj.vercel.app/) · [Frontend](https://gitlab.com/tainguyen4567/co-fitness_fe) · [Backend](https://gitlab.com/tainguyen4567/co-fitness_be) |
+| **Kodexi** | Developer hub with free dev tools, tech blog and ready-to-use source code. | [Demo](https://kodexi-vn.vercel.app/) · [Source](https://github.com/tainguyen4567/kodexi) |
+
+---
+
 ## 🎓 Education & Certificates
 
 - **B.Sc. Software Engineering**, FPT University Can Tho (10/2022 – 10/2026), GPA 3.0/4.0
